@@ -1,15 +1,15 @@
 [package]
-name = "quantum_launcher"
-version = "0.6.0"
-edition = "2024"
+name = "Velor"
+version = "0.0.0"
+edition = "2027"
 
-authors = ["Mrmayman <navneetkrishna22@gmail.com>"]
-description = "A simple, powerful Minecraft Launcher"
+authors = ["skp"]
+description = "A simple, Lightweight Client"
 keywords = ["minecraft", "mc", "launcher", "game-tools", "modding"]
 license = "GPL-3.0-only"
-homepage = "https://mrmayman.github.io/quantumlauncher"
-repository = "https://github.com/Mrmayman/quantumlauncher/"
-readme = "../README.md"
+homepage = "Soon"
+repository = "ASK IN DISCORD"
+readme = "Later"
 categories = ["games"]
 
 build = "build.rs"
